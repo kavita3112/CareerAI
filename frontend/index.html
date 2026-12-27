@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>CareerAI</h1>
+
+        <p class="tagline">
+            AI-Powered Resume Analyzer & Interview Preparation
+        </p>
+
+        <!-- SCREEN 1: Upload Resume -->
+        <section id="upload-screen">
+            <div class="card">
+                <h2>Analyze Your Resume</h2>
+
+                <p>
+                    Upload your resume and get personalized career insights.
+                </p>
+
+                <label for="resume" class="upload-box">
+                    <span>📄</span>
+                    <span id="file-name">Choose your resume</span>
+                    <small>PDF only for now</small>
+                </label>
+
+                <input type="file" id="resume" accept=".pdf">
+
+                <button id="analyze-btn">Analyze Resume</button>
+            </div>
+        </section>
+
+        <!-- SCREEN 2: Analysis Results -->
+        <section id="analysis-screen" style="display: none;">
+
+            <button id="back-btn" type="button">
+                ← Back to Upload
+            </button>
+
+            <div class="results-layout">
+
+                <div class="card">
+                    <h3>Extracted Resume Text</h3>
+                    <pre id="resume-text"></pre>
+                </div>
+
+                <div class="card">
+                    <div id="skills-result">
+
+
+                        <div id="resume-score">
+                            <h3>Resume Score</h3>
+                            <p><span id="score-value">0</span> / 100</p>
+                            <p id="score-feedback">Your resume score will appear here.</p>
+                        </div>
+
+
+                        <h3>Skills Analysis</h3>
+
+                        <div class="skills-columns">
+
+                            <div class="skill-box found-box">
+                                <h4>Skills Found</h4>
+                                <ul id="found-skills"></ul>
+                            </div>
+
+                            <div class="skill-box missing-box">
+                                <h4>Skills to Consider Learning</h4>
+                                <ul id="missing-skills"></ul>
+                            </div>
+
+                        </div>
+
+                        <div class="recommendation-box">
+                            <h3>Career Recommendations</h3>
+                            <p id="career-recommendation">
+                                Your personalized career recommendations will appear here.
+                            </p>
+                            <h4>Recommended Next Steps</h4>
+                            <ul id="recommended-steps"></ul>
+                        </div>
+
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
